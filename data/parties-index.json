@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-01T20:58:49+00:00",
+    "generated_at": "2026-12-03T02:09:49+00:00",
     "party_count": 95,
     "candidate_count": 25060
   },
@@ -504,6 +504,12 @@
       "council_count": 1
     },
     {
+      "key": "party-psychedelic-future",
+      "display_name": "Psychedelic Future",
+      "candidate_count": 1,
+      "council_count": 1
+    },
+    {
       "key": "party-redbridge-trade-union-party",
       "display_name": "Redbridge Trade Union Party",
       "candidate_count": 1,
@@ -530,12 +536,6 @@
     {
       "key": "party-the-christian-party-christian-peoples-alliance",
       "display_name": "The Christian Party Christian Peoples Alliance",
-      "candidate_count": 1,
-      "council_count": 1
-    },
-    {
-      "key": "party-the-moon-and-serpent-party",
-      "display_name": "The Moon And Serpent Party",
       "candidate_count": 1,
       "council_count": 1
     },

@@ -1,19 +1,19 @@
 {
   "_meta": {
-    "generated_at": "2026-12-01T20:58:49+00:00",
-    "party_key": "party-the-moon-and-serpent-party",
-    "display_name": "The Moon And Serpent Party",
+    "generated_at": "2026-12-03T02:09:49+00:00",
+    "party_key": "party-psychedelic-future",
+    "display_name": "Psychedelic Future",
     "candidate_count": 1,
     "council_count": 1,
     "raw_party_names": [
-      "The Moon And Serpent Party"
+      "Psychedelic Future"
     ]
   },
   "candidates": [
     {
       "person_id": 7633,
       "name": "Jason Stephen Pilley",
-      "party_name": "The Moon And Serpent Party",
+      "party_name": "Psychedelic Future",
       "council_slug": "southend-on-sea",
       "council_name": "Southend on Sea",
       "ward_name": "St Luke's"
