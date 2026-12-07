@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-06T11:50:24+00:00",
+    "generated_at": "2026-12-07T13:17:35+00:00",
     "party_key": "independent",
     "display_name": "Independent",
     "candidate_count": 1212,
@@ -442,17 +442,17 @@
       "ward_name": "Palfrey & The Delves"
     },
     {
-      "person_id": 135185,
-      "name": "Jamal Ahmed",
-      "party_name": "Independent",
+      "person_id": 112838,
+      "name": "Mushtaq Ahmed",
+      "party_name": "Walsall Community Independents Party",
       "council_slug": "walsall",
       "council_name": "Walsall",
       "ward_name": "St Matthew's"
     },
     {
-      "person_id": 112838,
-      "name": "Mushtaq Ahmed",
-      "party_name": "Walsall Community Independents Party",
+      "person_id": 135185,
+      "name": "Jamal Ahmed",
+      "party_name": "Independent",
       "council_slug": "walsall",
       "council_name": "Walsall",
       "ward_name": "St Matthew's"
@@ -554,16 +554,16 @@
       "ward_name": "Roe Lee"
     },
     {
-      "person_id": 132184,
-      "name": "Mukhtar Ali",
+      "person_id": 132185,
+      "name": "Sakib Ali",
       "party_name": "Your Bradford Independent group",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "Bowling & Barkerend"
     },
     {
-      "person_id": 132185,
-      "name": "Sakib Ali",
+      "person_id": 132184,
+      "name": "Mukhtar Ali",
       "party_name": "Your Bradford Independent group",
       "council_slug": "bradford",
       "council_name": "Bradford",
@@ -4498,16 +4498,16 @@
       "ward_name": "Great Horton"
     },
     {
-      "person_id": 13638,
-      "name": "Arshad Hussain",
+      "person_id": 110875,
+      "name": "Sharat Hussain",
       "party_name": "Independent",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "Toller"
     },
     {
-      "person_id": 110875,
-      "name": "Sharat Hussain",
+      "person_id": 13638,
+      "name": "Arshad Hussain",
       "party_name": "Independent",
       "council_slug": "bradford",
       "council_name": "Bradford",
@@ -4586,16 +4586,16 @@
       "ward_name": "Spitalfields & Banglatown"
     },
     {
-      "person_id": 82764,
-      "name": "Amo Hussain",
+      "person_id": 94319,
+      "name": "Izzy Hussain",
       "party_name": "Walsall Community Independents Party",
       "council_slug": "walsall",
       "council_name": "Walsall",
       "ward_name": "Paddock"
     },
     {
-      "person_id": 94319,
-      "name": "Izzy Hussain",
+      "person_id": 82764,
+      "name": "Amo Hussain",
       "party_name": "Walsall Community Independents Party",
       "council_slug": "walsall",
       "council_name": "Walsall",
@@ -5274,16 +5274,16 @@
       "ward_name": "Clenchwarton & King's Lynn South"
     },
     {
-      "person_id": 81051,
-      "name": "David Kennedy",
+      "person_id": 138893,
+      "name": "Karen Kennedy",
       "party_name": "Independent",
       "council_slug": "south-tyneside",
       "council_name": "South Tyneside",
       "ward_name": "Primrose"
     },
     {
-      "person_id": 138893,
-      "name": "Karen Kennedy",
+      "person_id": 81051,
+      "name": "David Kennedy",
       "party_name": "Independent",
       "council_slug": "south-tyneside",
       "council_name": "South Tyneside",
@@ -5434,16 +5434,16 @@
       "ward_name": "Forest Gate South"
     },
     {
-      "person_id": 135153,
-      "name": "Tamzied Hossain Khan",
+      "person_id": 135152,
+      "name": "Obaid Khan",
       "party_name": "Newham Independents Party",
       "council_slug": "newham",
       "council_name": "Newham",
       "ward_name": "Plaistow South"
     },
     {
-      "person_id": 135152,
-      "name": "Obaid Khan",
+      "person_id": 135153,
+      "name": "Tamzied Hossain Khan",
       "party_name": "Newham Independents Party",
       "council_slug": "newham",
       "council_name": "Newham",
@@ -7210,8 +7210,8 @@
       "ward_name": "Bastwell & Daisyfield"
     },
     {
-      "person_id": 132009,
-      "name": "Safvan Patel",
+      "person_id": 132008,
+      "name": "Maulana Siddiq Patel",
       "party_name": "Independent",
       "council_slug": "blackburn-with-darwen",
       "council_name": "Blackburn With Darwen",
@@ -7226,8 +7226,8 @@
       "ward_name": "Wensley Fold"
     },
     {
-      "person_id": 132008,
-      "name": "Maulana Siddiq Patel",
+      "person_id": 132009,
+      "name": "Safvan Patel",
       "party_name": "Independent",
       "council_slug": "blackburn-with-darwen",
       "council_name": "Blackburn With Darwen",
