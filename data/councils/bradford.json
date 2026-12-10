@@ -1,7 +1,7 @@
 {
   "_meta": {
     "election_date": "2026-05-07",
-    "generated_at": "2026-12-09T16:36:44+00:00",
+    "generated_at": "2026-12-10T18:03:58+00:00",
     "council_slug": "bradford",
     "council_name": "Bradford"
   },
@@ -78,13 +78,13 @@
           "party_name": "Labour Party"
         },
         {
-          "person_id": 38326,
-          "name": "Caroline Whitaker",
+          "person_id": 110880,
+          "name": "Neil Whitaker",
           "party_name": "Green Party"
         },
         {
-          "person_id": 110880,
-          "name": "Neil Whitaker",
+          "person_id": 38326,
+          "name": "Caroline Whitaker",
           "party_name": "Green Party"
         }
       ]
@@ -473,14 +473,14 @@
           "party_name": "Labour and Co-operative Party"
         },
         {
-          "person_id": 105369,
-          "name": "Sangeeta Kauser Khan",
-          "party_name": "Conservative and Unionist Party"
-        },
-        {
           "person_id": 13467,
           "name": "Hassan Uzzaman Khan",
           "party_name": "Labour and Co-operative Party"
+        },
+        {
+          "person_id": 105369,
+          "name": "Sangeeta Kauser Khan",
+          "party_name": "Conservative and Unionist Party"
         },
         {
           "person_id": 132195,
@@ -762,7 +762,7 @@
           "party_name": "Conservative and Unionist Party"
         },
         {
-          "person_id": 132247,
+          "person_id": 92411,
           "name": "Zaf Shah",
           "party_name": "Green Party"
         },
@@ -815,14 +815,14 @@
           "party_name": "Green Party"
         },
         {
-          "person_id": 2891,
-          "name": "Raja Sakhawat Hussain",
-          "party_name": "Independent"
-        },
-        {
           "person_id": 65481,
           "name": "Zubair Hussain",
           "party_name": "Conservative and Unionist Party"
+        },
+        {
+          "person_id": 2891,
+          "name": "Raja Sakhawat Hussain",
+          "party_name": "Independent"
         },
         {
           "person_id": 132418,
@@ -996,13 +996,13 @@
           "party_name": "Your Bradford Independent group"
         },
         {
-          "person_id": 75594,
-          "name": "Aleem Bashir",
+          "person_id": 132278,
+          "name": "Shabana Bashir",
           "party_name": "Your Bradford Independent group"
         },
         {
-          "person_id": 132278,
-          "name": "Shabana Bashir",
+          "person_id": 75594,
+          "name": "Aleem Bashir",
           "party_name": "Your Bradford Independent group"
         },
         {
@@ -2085,9 +2085,9 @@
           "party_name": "Conservative and Unionist Party"
         },
         {
-          "person_id": 38368,
-          "name": "Kamran Hussain",
-          "party_name": "Labour Party"
+          "person_id": 110875,
+          "name": "Sharat Hussain",
+          "party_name": "Independent"
         },
         {
           "person_id": 13638,
@@ -2095,9 +2095,9 @@
           "party_name": "Independent"
         },
         {
-          "person_id": 110875,
-          "name": "Sharat Hussain",
-          "party_name": "Independent"
+          "person_id": 38368,
+          "name": "Kamran Hussain",
+          "party_name": "Labour Party"
         },
         {
           "person_id": 131819,
@@ -2261,14 +2261,14 @@
           "party_name": "Reform UK"
         },
         {
-          "person_id": 132138,
-          "name": "Alayna Khan",
-          "party_name": "Your Bradford Independent group"
-        },
-        {
           "person_id": 13472,
           "name": "Sabiya Akhtar Khan",
           "party_name": "Labour Party"
+        },
+        {
+          "person_id": 132138,
+          "name": "Alayna Khan",
+          "party_name": "Your Bradford Independent group"
         },
         {
           "person_id": 94064,
