@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "generated_at": "2026-12-13T17:34:41+00:00",
+    "party_key": "party-all-communities-together",
+    "display_name": "All Communities Together",
+    "candidate_count": 4,
+    "council_count": 1,
+    "raw_party_names": [
+      "All Communities Together"
+    ]
+  },
+  "candidates": [
+    {
+      "person_id": 15394,
+      "name": "Jayson Allan Hargreaves",
+      "party_name": "All Communities Together",
+      "council_slug": "wigan",
+      "council_name": "Wigan",
+      "ward_name": "Leigh South"
+    },
+    {
+      "person_id": 129863,
+      "name": "Michael Thomas Livesey",
+      "party_name": "All Communities Together",
+      "council_slug": "wigan",
+      "council_name": "Wigan",
+      "ward_name": "Atherton South & Lilford"
+    },
+    {
+      "person_id": 111165,
+      "name": "Richard Andrew Scott",
+      "party_name": "All Communities Together",
+      "council_slug": "wigan",
+      "council_name": "Wigan",
+      "ward_name": "Golborne & Lowton West"
+    },
+    {
+      "person_id": 98271,
+      "name": "Hannah Elizabeth Sephton",
+      "party_name": "All Communities Together",
+      "council_slug": "wigan",
+      "council_name": "Wigan",
+      "ward_name": "Leigh Central & Higher Folds"
+    }
+  ]
+}

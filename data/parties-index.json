@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-12T18:05:46+00:00",
-    "party_count": 95,
+    "generated_at": "2026-12-13T17:34:41+00:00",
+    "party_count": 96,
     "candidate_count": 25060
   },
   "parties": [
@@ -38,7 +38,7 @@
     {
       "key": "independent",
       "display_name": "Independent",
-      "candidate_count": 1212,
+      "candidate_count": 1208,
       "council_count": 124
     },
     {
@@ -261,6 +261,12 @@
       "key": "party-the-black-country-party",
       "display_name": "The Black Country Party",
       "candidate_count": 5,
+      "council_count": 1
+    },
+    {
+      "key": "party-all-communities-together",
+      "display_name": "All Communities Together",
+      "candidate_count": 4,
       "council_count": 1
     },
     {
