@@ -1,7 +1,7 @@
 {
   "_meta": {
     "election_date": "2026-05-07",
-    "generated_at": "2026-12-13T17:34:41+00:00",
+    "generated_at": "2026-12-14T19:07:23+00:00",
     "council_slug": "gosport",
     "council_name": "Gosport"
   },
@@ -346,6 +346,11 @@
       "candidate_count": 5,
       "candidates": [
         {
+          "person_id": 88608,
+          "name": "Miles Clifford Fletcher",
+          "party_name": "Green Party"
+        },
+        {
           "person_id": 88609,
           "name": "David Frederick Gary",
           "party_name": "Conservative and Unionist Party"
@@ -364,11 +369,6 @@
           "person_id": 78066,
           "name": "Hilary Ruth Percival",
           "party_name": "Labour Party"
-        },
-        {
-          "person_id": 111141,
-          "name": "Miles Clifford Fletcher Plested",
-          "party_name": "Green Party"
         }
       ]
     },
