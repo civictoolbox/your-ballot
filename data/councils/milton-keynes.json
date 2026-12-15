@@ -1,7 +1,7 @@
 {
   "_meta": {
     "election_date": "2026-05-07",
-    "generated_at": "2026-12-14T19:07:23+00:00",
+    "generated_at": "2026-12-15T23:00:01+00:00",
     "council_slug": "milton-keynes",
     "council_name": "Milton Keynes"
   },
@@ -277,13 +277,13 @@
       "candidate_count": 15,
       "candidates": [
         {
-          "person_id": 13002,
-          "name": "Kerrie Bradburn",
+          "person_id": 12997,
+          "name": "Marie Bradburn",
           "party_name": "Liberal Democrats"
         },
         {
-          "person_id": 12997,
-          "name": "Marie Bradburn",
+          "person_id": 13002,
+          "name": "Kerrie Bradburn",
           "party_name": "Liberal Democrats"
         },
         {
@@ -1263,8 +1263,8 @@
           "party_name": "Reform UK"
         },
         {
-          "person_id": 130033,
-          "name": "David William Priest",
+          "person_id": 12989,
+          "name": "Dave Priest",
           "party_name": "Reform UK"
         },
         {

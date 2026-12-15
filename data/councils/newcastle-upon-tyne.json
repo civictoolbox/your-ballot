@@ -1,7 +1,7 @@
 {
   "_meta": {
     "election_date": "2026-05-07",
-    "generated_at": "2026-12-14T19:07:23+00:00",
+    "generated_at": "2026-12-15T23:00:01+00:00",
     "council_slug": "newcastle-upon-tyne",
     "council_name": "Newcastle upon Tyne"
   },
@@ -994,7 +994,7 @@
           "party_name": "Green Party"
         },
         {
-          "person_id": 135985,
+          "person_id": 111780,
           "name": "Killian McCartney",
           "party_name": "Labour Party"
         },
@@ -1301,13 +1301,13 @@
           "party_name": "Labour Party"
         },
         {
-          "person_id": 134077,
-          "name": "Mark Gardner",
+          "person_id": 134076,
+          "name": "John Paul Gardner",
           "party_name": "Reform UK"
         },
         {
-          "person_id": 134076,
-          "name": "John Paul Gardner",
+          "person_id": 134077,
+          "name": "Mark Gardner",
           "party_name": "Reform UK"
         },
         {
