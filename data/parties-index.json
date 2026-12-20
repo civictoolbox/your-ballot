@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-19T09:09:10+00:00",
+    "generated_at": "2026-12-20T09:18:32+00:00",
     "party_count": 96,
     "candidate_count": 25060
   },
@@ -126,8 +126,8 @@
       "council_count": 12
     },
     {
-      "key": "communist",
-      "display_name": "Communist Party of Britain",
+      "key": "party-communist-party",
+      "display_name": "Communist Party",
       "candidate_count": 13,
       "council_count": 9
     },
