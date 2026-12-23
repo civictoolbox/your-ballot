@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-22T10:08:16+00:00",
+    "generated_at": "2026-12-23T09:55:10+00:00",
     "party_key": "independent",
     "display_name": "Independent",
     "candidate_count": 1208,
@@ -601,16 +601,16 @@
       "ward_name": "Lanehead"
     },
     {
-      "person_id": 135439,
-      "name": "Nuran Ali",
+      "person_id": 135438,
+      "name": "Hasan Ali",
       "party_name": "Enfield Community Independents Party",
       "council_slug": "enfield",
       "council_name": "Enfield",
       "ward_name": "Highfield"
     },
     {
-      "person_id": 135438,
-      "name": "Hasan Ali",
+      "person_id": 135439,
+      "name": "Nuran Ali",
       "party_name": "Enfield Community Independents Party",
       "council_slug": "enfield",
       "council_name": "Enfield",
@@ -1281,16 +1281,16 @@
       "ward_name": "Keighley Central"
     },
     {
-      "person_id": 132278,
-      "name": "Shabana Bashir",
+      "person_id": 75594,
+      "name": "Aleem Bashir",
       "party_name": "Your Bradford Independent group",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "Heaton & Frizinghall"
     },
     {
-      "person_id": 75594,
-      "name": "Aleem Bashir",
+      "person_id": 132278,
+      "name": "Shabana Bashir",
       "party_name": "Your Bradford Independent group",
       "council_slug": "bradford",
       "council_name": "Bradford",
@@ -2729,16 +2729,16 @@
       "ward_name": "Sunbury Common & Ashford Common"
     },
     {
-      "person_id": 99024,
-      "name": "Margaret Donnelly",
+      "person_id": 11195,
+      "name": "Marc Donnelly",
       "party_name": "Independent",
       "council_slug": "newcastle-upon-tyne",
       "council_name": "Newcastle upon Tyne",
       "ward_name": "Chapel"
     },
     {
-      "person_id": 11195,
-      "name": "Marc Donnelly",
+      "person_id": 99024,
+      "name": "Margaret Donnelly",
       "party_name": "Independent",
       "council_slug": "newcastle-upon-tyne",
       "council_name": "Newcastle upon Tyne",
@@ -3849,16 +3849,16 @@
       "ward_name": "Park"
     },
     {
-      "person_id": 138949,
-      "name": "Vicky Harrison",
+      "person_id": 5445,
+      "name": "Steve Harrison",
       "party_name": "Independent",
       "council_slug": "south-tyneside",
       "council_name": "South Tyneside",
       "ward_name": "Cleadon Park & Harton Moor"
     },
     {
-      "person_id": 5445,
-      "name": "Steve Harrison",
+      "person_id": 138949,
+      "name": "Vicky Harrison",
       "party_name": "Independent",
       "council_slug": "south-tyneside",
       "council_name": "South Tyneside",
@@ -4489,16 +4489,16 @@
       "ward_name": "Great Horton"
     },
     {
-      "person_id": 13638,
-      "name": "Arshad Hussain",
+      "person_id": 110875,
+      "name": "Sharat Hussain",
       "party_name": "Independent",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "Toller"
     },
     {
-      "person_id": 110875,
-      "name": "Sharat Hussain",
+      "person_id": 13638,
+      "name": "Arshad Hussain",
       "party_name": "Independent",
       "council_slug": "bradford",
       "council_name": "Bradford",
@@ -4513,16 +4513,16 @@
       "ward_name": "Daneshouse with Stoneyholme"
     },
     {
-      "person_id": 132159,
-      "name": "Yousaf Khan Hussain",
+      "person_id": 132158,
+      "name": "Khuram Hussain",
       "party_name": "Independent",
       "council_slug": "hackney",
       "council_name": "Hackney",
       "ward_name": "Stamford Hill West"
     },
     {
-      "person_id": 132158,
-      "name": "Khuram Hussain",
+      "person_id": 132159,
+      "name": "Yousaf Khan Hussain",
       "party_name": "Independent",
       "council_slug": "hackney",
       "council_name": "Hackney",
@@ -4577,16 +4577,16 @@
       "ward_name": "Spitalfields & Banglatown"
     },
     {
-      "person_id": 82764,
-      "name": "Amo Hussain",
+      "person_id": 94319,
+      "name": "Izzy Hussain",
       "party_name": "Walsall Community Independents Party",
       "council_slug": "walsall",
       "council_name": "Walsall",
       "ward_name": "Paddock"
     },
     {
-      "person_id": 94319,
-      "name": "Izzy Hussain",
+      "person_id": 82764,
+      "name": "Amo Hussain",
       "party_name": "Walsall Community Independents Party",
       "council_slug": "walsall",
       "council_name": "Walsall",
@@ -6369,16 +6369,16 @@
       "ward_name": "Bensham Manor"
     },
     {
-      "person_id": 38323,
-      "name": "Adam Lee Mitchell",
+      "person_id": 37648,
+      "name": "Tracey Ann Mitchell",
       "party_name": "Newcastle Independents",
       "council_slug": "newcastle-upon-tyne",
       "council_name": "Newcastle upon Tyne",
       "ward_name": "Denton & Westerhope"
     },
     {
-      "person_id": 37648,
-      "name": "Tracey Ann Mitchell",
+      "person_id": 38323,
+      "name": "Adam Lee Mitchell",
       "party_name": "Newcastle Independents",
       "council_slug": "newcastle-upon-tyne",
       "council_name": "Newcastle upon Tyne",
@@ -7353,16 +7353,16 @@
       "ward_name": "Northfield"
     },
     {
-      "person_id": 76470,
-      "name": "Ayrton Pointon",
+      "person_id": 76474,
+      "name": "David Pointon",
       "party_name": "Independent",
       "council_slug": "wakefield",
       "council_name": "Wakefield",
       "ward_name": "Ackworth, North Elmsall & Upton"
     },
     {
-      "person_id": 76474,
-      "name": "David Pointon",
+      "person_id": 76470,
+      "name": "Ayrton Pointon",
       "party_name": "Independent",
       "council_slug": "wakefield",
       "council_name": "Wakefield",
@@ -7985,17 +7985,17 @@
       "ward_name": "Little Horton"
     },
     {
-      "person_id": 110871,
-      "name": "Rizwan Saleem",
-      "party_name": "Your Bradford Independent group",
+      "person_id": 131914,
+      "name": "Bahlal Khalid Saleem",
+      "party_name": "Independent",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "City"
     },
     {
-      "person_id": 131914,
-      "name": "Bahlal Khalid Saleem",
-      "party_name": "Independent",
+      "person_id": 110871,
+      "name": "Rizwan Saleem",
+      "party_name": "Your Bradford Independent group",
       "council_slug": "bradford",
       "council_name": "Bradford",
       "ward_name": "City"
